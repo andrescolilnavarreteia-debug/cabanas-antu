@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cabañas Antü | Valle de Elqui · Quebrada de Pinto</title>
+  <meta name="description" content="Cabañas Antü en Quebrada de Pinto, Valle de Elqui. 8 cabañas equipadas de 3 a 6 personas desde $40.000/noche. Piscina, quincho, restaurant, áreas verdes y pet friendly. Reserva directo por WhatsApp." />
+
+  <!-- Tipografías Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Iconos Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Barra de navegación -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#inicio" class="brand" aria-label="Cabañas Antü Inicio">
+        <img src="assets/img/logo.jpg" alt="Logo Cabañas Antü Valle de Elqui" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">Cabañas Antü</span>
+          <span class="brand-sub">Valle de Elqui</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#inicio">Inicio</a>
+        <a href="#cabanas">Cabañas</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#experiencias">Valle del Elqui</a>
+        <a href="#galeria">Galería</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://wa.me/56938981998?text=Hola%20Caba%C3%B1as%20Ant%C3%BC%2C%20quisiera%20consultar%20disponibilidad." target="_blank" rel="noopener" class="btn btn-whatsapp-nav">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>Reservar</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Principal -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <img src="assets/img/piscina-hero.jpg" alt="Piscina y cerros del Valle de Elqui en Cabañas Antü" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <i class="fa-solid fa-sun"></i>
+        <span>Quebrada de Pinto · Entre Paihuano y Pisco Elqui</span>
+      </div>
+
+      <h1>Tu descanso bajo el sol del <span>Valle de Elqui</span></h1>
+      <p class="hero-lead">
+        8 acogedoras cabañas equipadas para 3 a 6 personas en un entorno natural lleno de color, piscina, quincho propio y la calidez de nuestra gente. A orilla de carretera y a minutos de los mejores destinos del valle.
+      </p>
+
+      <div class="hero-highlights">
+        <div class="highlight-pill"><i class="fa-solid fa-tag"></i> Desde <strong>$40.000</strong> / noche</div>
+        <div class="highlight-pill"><i class="fa-solid fa-paw"></i> Pet Friendly</div>
+        <div class="highlight-pill"><i class="fa-solid fa-water-ladder"></i> Piscina y Áreas Verdes</div>
+      </div>
+
+      <!-- Cotizador / Reserva rápida directo a WhatsApp -->
+      <form class="quick-book" id="quickBookForm">
+        <div class="qb-field">
+          <label for="qbCheckin"><i class="fa-regular fa-calendar"></i> Llegada</label>
+          <input type="date" id="qbCheckin" required />
+        </div>
+        <div class="qb-field">
+          <label for="qbCheckout"><i class="fa-regular fa-calendar-check"></i> Salida</label>
+          <input type="date" id="qbCheckout" required />
+        </div>
+        <div class="qb-field">
+          <label for="qbGuests"><i class="fa-solid fa-users"></i> Personas</label>
+          <select id="qbGuests">
+            <option value="2 personas">2 personas</option>
+            <option value="3 personas" selected>3 personas</option>
+            <option value="4 personas">4 personas</option>
+            <option value="5 personas">5 personas</option>
+            <option value="6 personas">6 personas</option>
+            <option value="Grupo / Empresa (7+)">Grupo / Empresa (7+)</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary qb-submit">
+          <i class="fa-brands fa-whatsapp"></i>
+          Consultar por WhatsApp
+        </button>
+      </form>
+    </div>
+
+    <div class="hero-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+        <path d="M0,45 C320,95 1120,-5 1440,50 L1440,90 L0,90 Z" fill="#FFFBF5"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Franja de bienvenida / Por qué elegirnos -->
+  <section class="intro-strip">
+    <div class="container intro-grid">
+      <div class="intro-card intro-sun">
+        <i class="fa-solid fa-house-chimney"></i>
+        <div>
+          <h3>8 Cabañas Equipadas</h3>
+          <p>Espacios cómodos para parejas, familias y grupos de hasta 6 personas.</p>
+        </div>
+      </div>
+      <div class="intro-card intro-sky">
+        <i class="fa-solid fa-road"></i>
+        <div>
+          <h3>Acceso Directo</h3>
+          <p>A orilla de carretera en Quebrada de Pinto, con estacionamiento privado.</p>
+        </div>
+      </div>
+      <div class="intro-card intro-green">
+        <i class="fa-solid fa-utensils"></i>
+        <div>
+          <h3>Quincho y Restaurant</h3>
+          <p>Parrilla en cada cabaña y restaurant dentro del mismo recinto.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Cabañas -->
+  <section class="section" id="cabanas">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Alojamiento</span>
+        <h2>Nuestras Cabañas</h2>
+        <p>Descansa con todas las comodidades rodeado de vegetación, cerros multicolores y el cielo más limpio del norte de Chile.</p>
+      </div>
+
+      <div class="cabins-grid">
+        <!-- Cabaña 1 -->
+        <article class="cabin-card">
+          <div class="cabin-media">
+            <img src="assets/img/dormitorio-matrimonial-1.jpg" alt="Cabaña Pareja y 3 personas Cabañas Antü" loading="lazy" />
+            <span class="cabin-badge badge-sun">Desde $40.000 / noche</span>
+          </div>
+          <div class="cabin-body">
+            <div class="cabin-meta">
+              <span><i class="fa-solid fa-user-group"></i> 2 a 3 personas</span>
+              <span><i class="fa-solid fa-bed"></i> Cama matrimonial</span>
+            </div>
+            <h3>Cabaña Antü · 3 Personas</h3>
+            <p>Ideal para parejas o familias pequeñas. Dormitorio acogedor, TV, frigobar, ventilador, baño privado y terraza exterior.</p>
+            <ul class="cabin-features">
+              <li><i class="fa-solid fa-check"></i> Quincho y parrilla propia</li>
+              <li><i class="fa-solid fa-check"></i> Wi-Fi y TV Cable</li>
+              <li><i class="fa-solid fa-check"></i> Acceso libre a piscina</li>
+            </ul>
+            <a href="https://wa.me/56938981998?text=Hola%20Caba%C3%B1as%20Ant%C3%BC%2C%20me%20interesa%20la%20Caba%C3%B1a%20para%202%20a%203%20personas." target="_blank" rel="noopener" class="btn btn-cabin">
+              <i class="fa-brands fa-whatsapp"></i> Consultar disponibilidad
+            </a>
+          </div>
+        </article>
+
+        <!-- Cabaña 2 -->
+        <article class="cabin-card">
+          <div class="cabin-media">
+            <img src="assets/img/dormitorio-camarotes.jpg" alt="Cabaña Familiar 4 a 5 personas Cabañas Antü" loading="lazy" />
+            <span class="cabin-badge badge-sky">Familiar</span>
+          </div>
+          <div class="cabin-body">
+            <div class="cabin-meta">
+              <span><i class="fa-solid fa-users"></i> 4 a 5 personas</span>
+              <span><i class="fa-solid fa-bed"></i> Matrimonial + Camarotes</span>
+            </div>
+            <h3>Cabaña Valle · 4 a 5 Personas</h3>
+            <p>Pensada para disfrutar en familia. Cuenta con dormitorio principal, habitación con camarotes, baño privado y amplia terraza.</p>
+            <ul class="cabin-features">
+              <li><i class="fa-solid fa-check"></i> Quincho y parrilla propia</li>
+              <li><i class="fa-solid fa-check"></i> Estacionamiento privado</li>
+              <li><i class="fa-solid fa-check"></i> Pet Friendly (se aceptan mascotas)</li>
+            </ul>
+            <a href="https://wa.me/56938981998?text=Hola%20Caba%C3%B1as%20Ant%C3%BC%2C%20me%20interesa%20la%20Caba%C3%B1a%20Familiar%20para%204%20a%205%20personas." target="_blank" rel="noopener" class="btn btn-cabin">
+              <i class="fa-brands fa-whatsapp"></i> Consultar disponibilidad
+            </a>
+          </div>
+        </article>
+
+        <!-- Cabaña 3 -->
+        <article class="cabin-card">
+          <div class="cabin-media">
+            <img src="assets/img/cabanas-dos-pisos.jpg" alt="Cabaña Grupal 6 personas Cabañas Antü" loading="lazy" />
+            <span class="cabin-badge badge-green">Hasta 6 personas</span>
+          </div>
+          <div class="cabin-body">
+            <div class="cabin-meta">
+              <span><i class="fa-solid fa-people-group"></i> Hasta 6 personas</span>
+              <span><i class="fa-solid fa-house"></i> Amplios espacios</span>
+            </div>
+            <h3>Cabaña Elqui · 6 Personas</h3>
+            <p>Nuestra opción más espaciosa para grupos de amigos o familias numerosas. Espacios cómodos a pasos de las áreas verdes.</p>
+            <ul class="cabin-features">
+              <li><i class="fa-solid fa-check"></i> Quincho y parrilla equipada</li>
+              <li><i class="fa-solid fa-check"></i> Cercana a piscina y juegos</li>
+              <li><i class="fa-solid fa-check"></i> Convenios grupos y empresas</li>
+            </ul>
+            <a href="https://wa.me/56938981998?text=Hola%20Caba%C3%B1as%20Ant%C3%BC%2C%20me%20interesa%20la%20Caba%C3%B1a%20para%206%20personas." target="_blank" rel="noopener" class="btn btn-cabin">
+              <i class="fa-brands fa-whatsapp"></i> Consultar disponibilidad
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Banner Convenios -->
+      <div class="convenio-banner">
+        <div class="convenio-info">
+          <span class="convenio-pill"><i class="fa-solid fa-briefcase"></i> Empresas y Delegaciones</span>
+          <h3>¿Viajas en grupo o necesitas alojamiento para tu equipo de trabajo?</h3>
+          <p>Contamos con <strong>convenios especiales para grupos y empresas</strong> con tarifas preferenciales durante todo el año.</p>
+        </div>
+        <a href="https://wa.me/56938981998?text=Hola%20Caba%C3%B1as%20Ant%C3%BC%2C%20quisiera%20cotizar%20un%20convenio%20para%20grupo%20o%20empresa." target="_blank" rel="noopener" class="btn btn-primary">
+          <i class="fa-brands fa-whatsapp"></i> Cotizar Convenio
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Servicios e Instalaciones -->
+  <section class="section section-warm" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Comodidades</span>
+        <h2>Servicios del Complejo</h2>
+        <p>Todo lo necesario para que tu estadía en el Valle de Elqui sea relajada, cómoda e inolvidable.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-item">
+          <div class="service-icon icon-sky"><i class="fa-solid fa-water-ladder"></i></div>
+          <h3>Piscina al Aire Libre</h3>
+          <p>Amplia piscina rodeada de reposeras, sombra natural y vista directa a los cerros del valle.</p>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon icon-sun"><i class="fa-solid fa-fire-burner"></i></div>
+          <h3>Quincho y Parrilla</h3>
+          <p>Cada cabaña cuenta con espacio para asados y compartir al aire libre.</p>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon icon-terra"><i class="fa-solid fa-utensils"></i></div>
+          <h3>Restaurant en el Recinto</h3>
+          <p>Disfruta de rica gastronomía local y terraza techada sin necesidad de salir del complejo.</p>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon icon-green"><i class="fa-solid fa-tree"></i></div>
+          <h3>Áreas Verdes y Juegos</h3>
+          <p>Pasillos arborizados, jardines, sombras naturales y espacios seguros para niños.</p>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon icon-purple"><i class="fa-solid fa-wifi"></i></div>
+          <h3>Wi-Fi y TV Cable</h3>
+          <p>Mantente conectado y disfruta de entretenimiento en tu cabaña cuando quieras descansar.</p>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon icon-amber"><i class="fa-solid fa-square-parking"></i></div>
+          <h3>Estacionamiento Privado</h3>
+          <p>Estacionamiento seguro dentro del recinto y acceso cómodo directo desde la carretera.</p>
+        </div>
+
+        <div class="service-item service-wide">
+          <div class="service-icon icon-green"><i class="fa-solid fa-paw"></i></div>
+          <div>
+            <h3>¡Somos Pet Friendly!</h3>
+            <p>Tu mascota también es parte de la familia. Puedes traerla a disfrutar del Valle de Elqui junto a ti (consulta condiciones al reservar).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Valle del Elqui / Experiencias -->
+  <section class="section section-elqui" id="experiencias">
+    <div class="container">
+      <div class="section-header section-header-light">
+        <span class="section-tag tag-light">Entorno y Turismo</span>
+        <h2>En el Corazón del Valle de Elqui</h2>
+        <p>Nuestra ubicación en <strong>Quebrada de Pinto</strong> te deja a pocos minutos de los pueblos más emblemáticos del valle.</p>
+      </div>
+
+      <div class="elqui-grid">
+        <div class="elqui-card">
+          <span class="elqui-time">A 3 min</span>
+          <h3>Montegrande</h3>
+          <p>Visita la Casa Escuela de Gabriela Mistral, su mausoleo y las tradicionales tiendas de artesanía.</p>
+        </div>
+        <div class="elqui-card">
+          <span class="elqui-time">A 5 min</span>
+          <h3>Paihuano</h3>
+          <p>Pueblo lleno de historia, viñas, pisqueras artesanales y gastronomía típica elquina.</p>
+        </div>
+        <div class="elqui-card">
+          <span class="elqui-time">A 7 min</span>
+          <h3>Pisco Elqui</h3>
+          <p>Plaza pintoresca, iglesia, ferias artesanales, destilerías y tours astronómicos nocturnos.</p>
+        </div>
+        <div class="elqui-card">
+          <span class="elqui-time">A 12 min</span>
+          <h3>Horcón</h3>
+          <p>Pueblo de artesanos al final del valle, ideal para caminatas, río y tardes tranquilas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Galería -->
+  <section class="section" id="galeria">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Conoce el lugar</span>
+        <h2>Galería de Fotos</h2>
+        <p>Haz clic en cualquier fotografía para verla en pantalla completa.</p>
+      </div>
+
+      <div class="gallery-filters" role="tablist" aria-label="Filtros de galería">
+        <button class="filter-btn active" data-filter="all">Todas</button>
+        <button class="filter-btn" data-filter="piscina">Piscina y Jardines</button>
+        <button class="filter-btn" data-filter="cabanas">Cabañas e Interiores</button>
+        <button class="filter-btn" data-filter="quincho">Quincho y Restaurant</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <figure class="gallery-item" data-category="piscina">
+          <img src="assets/img/piscina-hero.jpg" alt="Piscina al aire libre con vista a los cerros" loading="lazy" />
+          <figcaption>Piscina al aire libre</figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="quincho">
+          <img src="assets/img/quincho-terraza.jpg" alt="Terraza techada y mesas junto a las cabañas" loading="lazy" />
+          <figcaption>Terraza techada y comedor</figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="quincho">
+          <img src="assets/img/restaurant-terraza.jpg" alt="Zona de restaurant y descanso" loading="lazy" />
+          <figcaption>Restaurant del recinto</figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="cabanas">
+          <img src="assets/img/cabanas-dos-pisos.jpg" alt="Cabañas de dos pisos rodeadas de vegetación" loading="lazy" />
+          <figcaption>Sector cabañas 2 pisos</figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="piscina">
+          <img src="assets/img/complejo-pasillo.jpg" alt="Pasillo principal del complejo bajo el cielo azul de Elqui" loading="lazy" />
+          <figcaption>Pasillo principal del complejo</figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="cabanas">
+          <img src="assets/img/dormitorio-matrimonial-1.jpg" alt="Dormitorio matrimonial equipado con TV y frigobar" loading="lazy" />
+          <figcaption>Dormitorio matrimonial y frigobar</figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="cabanas">
+          <img src="assets/img/dormitorio-matrimonial-2.jpg" alt="Vista interior dormitorio matrimonial" loading="lazy" />
+          <figcaption>Habitación matrimonial</figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="cabanas">
+          <img src="assets/img/dormitorio-camarotes.jpg" alt="Dormitorio familiar con camarotes" loading="lazy" />
+          <figcaption>Dormitorio familiar con camarotes</figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="cabanas">
+          <img src="assets/img/bano-privado.jpg" alt="Baño privado en cada cabaña" loading="lazy" />
+          <figcaption>Baño privado</figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="quincho">
+          <img src="assets/img/restaurant-exterior.jpg" alt="Exterior del restaurant y sombra natural" loading="lazy" />
+          <figcaption>Exterior del restaurant</figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="piscina">
+          <img src="assets/img/pasillo-verde.jpg" alt="Sendero verde con árboles frutales" loading="lazy" />
+          <figcaption>Áreas verdes y senderos</figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="piscina">
+          <img src="assets/img/jardin-cerro.jpg" alt="Vista hacia los cerros del Valle de Elqui" loading="lazy" />
+          <figcaption>Vista al Valle de Elqui</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar imagen"><i class="fa-solid fa-xmark"></i></button>
+    <img src="" alt="" id="lightboxImg" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <!-- Sección Ubicación y Mapa de Google -->
+  <section class="section section-warm" id="ubicacion">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Cómo Llegar</span>
+        <h2>Nuestra Ubicación en Google Maps</h2>
+        <p>Nos encontramos en <strong>Quebrada de Pinto</strong>, a orilla de carretera, entre Paihuano y Pisco Elqui.</p>
+      </div>
+
+      <div class="location-grid">
+        <div class="map-wrapper">
+          <iframe
+            title="Mapa de ubicación Cabañas Antü Valle de Elqui"
+            src="https://maps.google.com/maps?q=-30.0685122,-70.4948786&z=16&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+
+        <div class="location-card">
+          <h3><i class="fa-solid fa-location-dot"></i> Cabañas Antü · Valle de Elqui</h3>
+          <p class="location-address">Quebrada de Pinto, Comuna de Paihuano, Región de Coquimbo, Chile.</p>
+
+          <div class="route-list">
+            <div class="route-item"><span>Desde Paihuano</span><strong>5 min en auto</strong></div>
+            <div class="route-item"><span>Desde Montegrande</span><strong>3 min en auto</strong></div>
+            <div class="route-item"><span>Desde Pisco Elqui</span><strong>7 min en auto</strong></div>
+            <div class="route-item"><span>Desde Horcón</span><strong>12 min en auto</strong></div>
+          </div>
+
+          <div class="location-actions">
+            <a href="https://www.google.com/maps/place/Complejo+Turistico+Rincon+Chileno/@-30.0685122,-70.4948786,17z" target="_blank" rel="noopener" class="btn btn-sky">
+              <i class="fa-solid fa-diamond-turn-right"></i> Cómo llegar en Google Maps
+            </a>
+            <a href="https://wa.me/56938981998?text=Hola%20Caba%C3%B1as%20Ant%C3%BC%2C%20necesito%20indicaciones%20para%20llegar." target="_blank" rel="noopener" class="btn btn-outline">
+              <i class="fa-brands fa-whatsapp"></i> Pedir ubicación por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Contacto Directo -->
+  <section class="section" id="contacto">
+    <div class="container">
+      <div class="contact-box">
+        <div class="contact-info">
+          <span class="section-tag">Atención Directa</span>
+          <h2>¿Listo para tu escapada al Valle de Elqui?</h2>
+          <p>Escríbenos directo por WhatsApp y te respondemos al instante con disponibilidad y tarifas para tus fechas.</p>
+
+          <div class="contact-details">
+            <a href="https://wa.me/56938981998" target="_blank" rel="noopener" class="contact-row">
+              <div class="contact-icon"><i class="fa-brands fa-whatsapp"></i></div>
+              <div>
+                <small>WhatsApp Reservas</small>
+                <strong>+56 9 3898 1998</strong>
+              </div>
+            </a>
+            <div class="contact-row">
+              <div class="contact-icon"><i class="fa-solid fa-user-tie"></i></div>
+              <div>
+                <small>Administración</small>
+                <strong>Fernando Ramos Rivas</strong>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-icon"><i class="fa-solid fa-map-pin"></i></div>
+              <div>
+                <small>Dirección</small>
+                <strong>Quebrada de Pinto, Valle de Elqui</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <h3>Envíanos tu consulta por WhatsApp</h3>
+          <div class="form-group">
+            <label for="cfName">Tu nombre</label>
+            <input type="text" id="cfName" placeholder="Ej: Camila Rojas" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cfPeople">Cantidad de personas</label>
+              <select id="cfPeople">
+                <option value="2 personas">2 personas</option>
+                <option value="3 personas" selected>3 personas</option>
+                <option value="4 personas">4 personas</option>
+                <option value="5 personas">5 personas</option>
+                <option value="6 personas">6 personas</option>
+                <option value="Grupo / Empresa">Grupo / Empresa</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="cfDates">Fechas aproximadas</label>
+              <input type="text" id="cfDates" placeholder="Ej: 15 al 18 de enero" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="cfMessage">Mensaje</label>
+            <textarea id="cfMessage" rows="3" placeholder="Cuéntanos si vienes con mascota, si necesitas convenio o cualquier duda..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fa-brands fa-whatsapp"></i> Enviar mensaje a WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/img/logo.jpg" alt="Logo Cabañas Antü" class="footer-logo" />
+        <div>
+          <h3>Cabañas Antü</h3>
+          <p>Tu descanso bajo el sol del Valle de Elqui · Quebrada de Pinto.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#cabanas">Cabañas</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#galeria">Galería</a>
+        <a href="#ubicacion">Ubicación</a>
+      </div>
+      <div class="footer-copy">
+        <p>&copy; <span id="yearNow"></span> Cabañas Antü · Valle de Elqui. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón Flotante de WhatsApp -->
+  <a
+    href="https://wa.me/56938981998?text=Hola%20Caba%C3%B1as%20Ant%C3%BC%2C%20quisiera%20consultar%20disponibilidad%20y%20tarifas."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener"
+    aria-label="Contactar por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="wa-tooltip">¿Consultas? ¡Escríbenos!</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
