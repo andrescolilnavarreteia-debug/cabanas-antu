@@ -1519,3 +1519,108 @@ a {
     text-align: left;
   }
 }
+
+
+/* ==================== DESAYUNO AMANECER ANTÜ ==================== */
+.breakfast-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.breakfast-info {
+  background: var(--bg-warm);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border: 1.5px solid rgba(232, 106, 23, 0.18);
+}
+
+.breakfast-price-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  background: linear-gradient(135deg, var(--sun), var(--gold));
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 7px 16px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+  box-shadow: 0 6px 16px rgba(232, 106, 23, 0.25);
+}
+
+.breakfast-info h3 {
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+}
+
+.breakfast-info > p {
+  color: var(--text-muted);
+  font-size: 0.94rem;
+  margin-bottom: 18px;
+}
+
+.breakfast-list {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+  margin-bottom: 22px;
+  font-size: 0.93rem;
+}
+
+.breakfast-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.breakfast-list i {
+  color: var(--sun);
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+
+.breakfast-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.breakfast-hero-photo {
+  grid-column: span 2;
+  aspect-ratio: 16 / 10;
+}
+
+.zoom-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(30, 27, 75, 0.78);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  backdrop-filter: blur(4px);
+  pointer-events: none;
+}
+
+@media (max-width: 980px) {
+  .breakfast-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  .breakfast-gallery {
+    grid-template-columns: 1fr 1fr;
+  }
+}
