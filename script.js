@@ -93,6 +93,26 @@ document.addEventListener("DOMContentLoaded", () => {
     openWhatsApp(msg);
   });
 
+  // Selector de temporada (Temporada Baja vs Verano 2027)
+  const seasonBtns = document.querySelectorAll(".season-btn");
+  const priceBadges = document.querySelectorAll("[data-price-baja]");
+  const priceNotes = document.querySelectorAll("[data-note-baja]");
+
+  seasonBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      seasonBtns.forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      const season = btn.dataset.season;
+
+      priceBadges.forEach((el) => {
+        el.textContent = season === "verano" ? el.dataset.priceVerano : el.dataset.priceBaja;
+      });
+      priceNotes.forEach((el) => {
+        el.textContent = season === "verano" ? el.dataset.noteVerano : el.dataset.noteBaja;
+      });
+    });
+  });
+
   // Filtros de galería
   const filterBtns = document.querySelectorAll(".filter-btn");
   const galleryItems = document.querySelectorAll(".gallery-item");

@@ -1182,3 +1182,340 @@ a {
     padding: 22px;
   }
 }
+
+
+/* ==================== SELECTOR DE TEMPORADA Y TARIFAS ==================== */
+.season-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.season-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border-radius: 999px;
+  border: 2px solid #e6d7c7;
+  background: #fff;
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 0.94rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.season-btn.active,
+.season-btn:hover {
+  background: linear-gradient(135deg, var(--sun), var(--gold));
+  border-color: transparent;
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(232, 106, 23, 0.28);
+}
+
+.cabin-price-box {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding: 10px 14px;
+  background: var(--bg-warm);
+  border-radius: var(--radius-sm);
+}
+
+.cabin-price-amount {
+  font-family: "Fraunces", serif;
+  font-size: 1.55rem;
+  color: var(--sun-dark);
+}
+
+.cabin-price-note {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.pricing-footnote {
+  margin-top: 26px;
+  padding: 16px 22px;
+  background: var(--bg-warm);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 22px;
+  font-size: 0.92rem;
+  color: var(--text-main);
+}
+
+.pricing-footnote i {
+  color: var(--sun);
+  margin-right: 5px;
+}
+
+/* ==================== PROMOCIONES ESPECIALES Y GRUPOS ==================== */
+.promos-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.promo-card {
+  background: var(--surface);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border-top: 6px solid var(--sun);
+}
+
+.promo-christmas {
+  border-top-color: #b91c1c;
+}
+
+.promo-newyear {
+  border-top-color: var(--night);
+}
+
+.promo-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--sun-dark);
+  background: #ffedd5;
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.promo-newyear .promo-badge {
+  background: var(--sky-light);
+  color: var(--sky);
+}
+
+.promo-top h3 {
+  font-size: 1.5rem;
+  margin-bottom: 6px;
+}
+
+.promo-top p {
+  font-size: 0.93rem;
+  color: var(--text-muted);
+}
+
+.promo-table {
+  display: grid;
+  gap: 8px;
+}
+
+.promo-row {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr 1.1fr;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: var(--bg-cream);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+}
+
+.promo-row strong {
+  text-align: right;
+  color: #b91c1c;
+}
+
+.promo-highlight {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 14px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: var(--radius-sm);
+  color: #991b1b;
+  font-size: 0.9rem;
+}
+
+.promo-highlight i {
+  font-size: 1.2rem;
+}
+
+.promo-includes {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-top: auto;
+}
+
+.ny-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.ny-box {
+  background: var(--bg-cream);
+  border: 1.5px solid #e6d7c7;
+  border-radius: var(--radius-sm);
+  padding: 16px;
+}
+
+.ny-box-featured {
+  background: var(--night);
+  color: #fff;
+  border-color: var(--night);
+}
+
+.ny-box small {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  opacity: 0.82;
+  margin-bottom: 6px;
+}
+
+.ny-box strong {
+  font-size: 1.4rem;
+  color: var(--sun);
+}
+
+.ny-box-featured strong {
+  color: #fde047;
+}
+
+.ny-box strong span {
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.ny-box p {
+  font-size: 0.86rem;
+  margin-top: 8px;
+  opacity: 0.9;
+}
+
+/* Panel Grupos 30-50 personas */
+.groups-panel {
+  background: var(--surface);
+  border-radius: var(--radius-md);
+  padding: 30px;
+  box-shadow: var(--shadow-sm);
+  border: 1.5px solid rgba(232, 106, 23, 0.22);
+}
+
+.groups-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.groups-header h3 {
+  font-size: 1.45rem;
+  margin-bottom: 6px;
+}
+
+.groups-header p {
+  color: var(--text-muted);
+  max-width: 720px;
+  font-size: 0.94rem;
+}
+
+.groups-tiers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.tier-card {
+  background: var(--bg-cream);
+  border: 1.5px solid #e6d7c7;
+  border-radius: var(--radius-sm);
+  padding: 20px;
+}
+
+.tier-featured {
+  background: linear-gradient(135deg, #432818 0%, #6f4518 100%);
+  color: #fff;
+  border-color: transparent;
+}
+
+.tier-card small {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--sky);
+  margin-bottom: 6px;
+}
+
+.tier-featured small {
+  color: #fde047;
+}
+
+.tier-card strong {
+  display: block;
+  font-family: "Fraunces", serif;
+  font-size: 1.9rem;
+  color: var(--sun-dark);
+  line-height: 1.1;
+}
+
+.tier-featured strong {
+  color: #fff;
+}
+
+.tier-card span {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+.tier-featured span {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.tier-card p {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.tier-featured p {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+@media (max-width: 980px) {
+  .promos-grid,
+  .groups-tiers {
+    grid-template-columns: 1fr;
+  }
+
+  .groups-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 620px) {
+  .ny-options,
+  .promo-row {
+    grid-template-columns: 1fr;
+  }
+
+  .promo-row strong {
+    text-align: left;
+  }
+}
