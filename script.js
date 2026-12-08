@@ -113,6 +113,20 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
+  // Pestañas de Recomendaciones del Valle del Elqui
+  const recoTabs = document.querySelectorAll(".reco-tab");
+  const recoPanels = document.querySelectorAll(".reco-panel");
+
+  recoTabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      recoTabs.forEach((t) => t.classList.remove("active"));
+      recoPanels.forEach((p) => p.classList.remove("active"));
+      tab.classList.add("active");
+      const target = document.getElementById(`reco-${tab.dataset.reco}`);
+      target?.classList.add("active");
+    });
+  });
+
   // Filtros de galería
   const filterBtns = document.querySelectorAll(".filter-btn");
   const galleryItems = document.querySelectorAll(".gallery-item");
